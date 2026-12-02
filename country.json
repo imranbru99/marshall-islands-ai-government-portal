@@ -1,0 +1,482 @@
+{
+  "name": "Marshall Islands",
+  "slug": "marshall-islands",
+  "iso2": "MH",
+  "accent": "#003893",
+  "capital": "Majuro",
+  "officialName": "Republic of the Marshall Islands",
+  "tagline": "Majuro ministry desks for health, schools, and the atoll councils",
+  "population": "≈42,000",
+  "departmentsOnline": 8,
+  "languages": [
+    "Marshallese",
+    "English"
+  ],
+  "heroVariant": "minimal",
+  "valueProps": [
+    "Majuro and Ebeye hospital steps written for Health and Human Services",
+    "Fisheries and commerce kept at Natural Resources and Commerce",
+    "Ratak and Ralik chain routing by atoll"
+  ],
+  "priorityServices": [
+    "health-human-services",
+    "education-sports-training",
+    "finance-banking-postal",
+    "justice-immigration-labor",
+    "natural-resources-commerce",
+    "culture-internal-affairs"
+  ],
+  "nationalFocus": "Sending hospital, school, and land-weto questions to the Majuro ministry that holds them.",
+  "geo": {
+    "levels": [
+      "Chain",
+      "Atoll",
+      "Weto"
+    ],
+    "regions": [
+      {
+        "name": "Ratak Chain",
+        "districts": [
+          {
+            "name": "Majuro",
+            "areas": [
+              "Delap",
+              "Uliga",
+              "Rita"
+            ]
+          },
+          {
+            "name": "Arno",
+            "areas": [
+              "Arno",
+              "Ine",
+              "Longar"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ralik Chain",
+        "districts": [
+          {
+            "name": "Kwajalein",
+            "areas": [
+              "Ebeye",
+              "Kwajalein",
+              "Carlos"
+            ]
+          },
+          {
+            "name": "Jaluit",
+            "areas": [
+              "Jabor",
+              "Jaluit",
+              "Imiej"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary republic in free association with the United States. The Nitijela elects the president, who is both head of state and head of government.",
+  "executive": "President Hilda Heine is head of state and head of government. Verified 2 December 2026. The cabinet portfolios below are the ones listed for the current government.",
+  "repoDescription": "Marshall Islands citizen desk for President Hilda Heine's cabinet, the Ministry of Health and Human Services, and the atoll councils.",
+  "sources": [
+    "https://rmigov.com/",
+    "https://en.wikipedia.org/wiki/Government_of_the_Marshall_Islands"
+  ],
+  "ministries": [
+    {
+      "slug": "health-human-services",
+      "name": "Ministry of Health and Human Services",
+      "icon": "Stethoscope",
+      "description": "Health and Human Services runs Majuro Hospital, Ebeye Hospital, and the outer-island health centers.",
+      "services": [
+        {
+          "name": "Majuro Hospital file",
+          "description": "A patient opens a file at Majuro Hospital Residents of Marshall Islands file this with Ministry of Health and Human Services."
+        },
+        {
+          "name": "Outer-island referral",
+          "description": "A health center refers a patient to Majuro or Ebeye Residents of Marshall Islands file this with Ministry of Health and Human Services."
+        },
+        {
+          "name": "Child immunization card",
+          "description": "A center updates a child's immunization card Residents of Marshall Islands file this with Ministry of Health and Human Services."
+        }
+      ],
+      "commonIssues": [
+        "In Marshall Islands, which counter accepts Majuro Hospital file when the applicant lives outside the main city",
+        "A Outer-island referral file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Child immunization card after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Majuro Hospital file packet, matching the civil identity record.",
+        "Scan Outer-island referral supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Majuro Hospital file",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A patient opens a file at Majuro Hospital Residents of Marshall Islands file this with Ministry of Health and Human Services."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Majuro Hospital file form must match the identity document Marshall Islands already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Majuro Hospital file at Ministry of Health and Human Services and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education-sports-training",
+      "name": "Ministry of Education, Sports, and Training",
+      "icon": "GraduationCap",
+      "description": "Education, Sports, and Training runs public schools on Majuro, Ebeye, and the outer islands.",
+      "services": [
+        {
+          "name": "Public school place",
+          "description": "Parents seek a place in a public school Residents of Marshall Islands file this with Ministry of Education, Sports, and Training."
+        },
+        {
+          "name": "High school record",
+          "description": "A student requests a high-school record Residents of Marshall Islands file this with Ministry of Education, Sports, and Training."
+        },
+        {
+          "name": "Teacher posting",
+          "description": "A teacher asks which school the posting names Residents of Marshall Islands file this with Ministry of Education, Sports, and Training."
+        }
+      ],
+      "commonIssues": [
+        "In Marshall Islands, which counter accepts Public school place when the applicant lives outside the main city",
+        "A High school record file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Teacher posting after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Public school place packet, matching the civil identity record.",
+        "Scan High school record supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Public school place",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Parents seek a place in a public school Residents of Marshall Islands file this with Ministry of Education, Sports, and Training."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Public school place form must match the identity document Marshall Islands already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Public school place at Ministry of Education, Sports, and Training and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance-banking-postal",
+      "name": "Ministry of Finance, Banking, and Postal Services",
+      "icon": "Banknote",
+      "description": "Finance, Banking, and Postal Services handles the budget, revenue, and postal services.",
+      "services": [
+        {
+          "name": "Business revenue filing",
+          "description": "A business files the revenue return the finance ministry requires Residents of Marshall Islands file this with Ministry of Finance, Banking, and Postal Services."
+        },
+        {
+          "name": "Payroll query",
+          "description": "A public servant asks which pay run holds a salary Residents of Marshall Islands file this with Ministry of Finance, Banking, and Postal Services."
+        },
+        {
+          "name": "Postal address confirmation",
+          "description": "A resident confirms a Majuro postal address Residents of Marshall Islands file this with Ministry of Finance, Banking, and Postal Services."
+        }
+      ],
+      "commonIssues": [
+        "In Marshall Islands, which counter accepts Business revenue filing when the applicant lives outside the main city",
+        "A Payroll query file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Postal address confirmation after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Business revenue filing packet, matching the civil identity record.",
+        "Scan Payroll query supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Business revenue filing",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A business files the revenue return the finance ministry requires Residents of Marshall Islands file this with Ministry of Finance, Banking, and Postal Services."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Business revenue filing form must match the identity document Marshall Islands already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Business revenue filing at Ministry of Finance, Banking, and Postal Services and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "justice-immigration-labor",
+      "name": "Ministry of Justice, Immigration, and Labor",
+      "icon": "Scale",
+      "description": "This portfolio covers the attorney-general's side, immigration, and labor permits.",
+      "services": [
+        {
+          "name": "Work permit",
+          "description": "An employer asks about a work permit Residents of Marshall Islands file this with Ministry of Justice, Immigration, and Labor."
+        },
+        {
+          "name": "Immigration status",
+          "description": "A non-citizen asks about status under the compact and local rules Residents of Marshall Islands file this with Ministry of Justice, Immigration, and Labor."
+        },
+        {
+          "name": "Labor complaint",
+          "description": "A worker files a labor complaint Residents of Marshall Islands file this with Ministry of Justice, Immigration, and Labor."
+        }
+      ],
+      "commonIssues": [
+        "In Marshall Islands, which counter accepts Work permit when the applicant lives outside the main city",
+        "A Immigration status file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Labor complaint after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Work permit packet, matching the civil identity record.",
+        "Scan Immigration status supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Work permit",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "An employer asks about a work permit Residents of Marshall Islands file this with Ministry of Justice, Immigration, and Labor."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Work permit form must match the identity document Marshall Islands already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Work permit at Ministry of Justice, Immigration, and Labor and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "natural-resources-commerce",
+      "name": "Ministry of Natural Resources and Commerce",
+      "icon": "Fish",
+      "description": "Natural Resources and Commerce covers fisheries, agriculture, and business licences.",
+      "services": [
+        {
+          "name": "Fishing licence",
+          "description": "A vessel asks about a fishing licence Residents of Marshall Islands file this with Ministry of Natural Resources and Commerce."
+        },
+        {
+          "name": "Business licence",
+          "description": "A shop applies for a business licence Residents of Marshall Islands file this with Ministry of Natural Resources and Commerce."
+        },
+        {
+          "name": "Local produce query",
+          "description": "A producer asks which local-produce program is open Residents of Marshall Islands file this with Ministry of Natural Resources and Commerce."
+        }
+      ],
+      "commonIssues": [
+        "In Marshall Islands, which counter accepts Fishing licence when the applicant lives outside the main city",
+        "A Business licence file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Local produce query after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Fishing licence packet, matching the civil identity record.",
+        "Scan Business licence supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Fishing licence",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A vessel asks about a fishing licence Residents of Marshall Islands file this with Ministry of Natural Resources and Commerce."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Fishing licence form must match the identity document Marshall Islands already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Fishing licence at Ministry of Natural Resources and Commerce and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "culture-internal-affairs",
+      "name": "Ministry of Culture and Internal Affairs",
+      "icon": "Landmark",
+      "description": "Culture and Internal Affairs works with local governments and land records Residents of Marshall Islands use Ministry of Culture and Internal Affairs for this work.",
+      "services": [
+        {
+          "name": "Land interest record",
+          "description": "A family asks what land interest is recorded Residents of Marshall Islands file this with Ministry of Culture and Internal Affairs."
+        },
+        {
+          "name": "Local government ordinance",
+          "description": "An atoll council asks whether an ordinance is confirmed Residents of Marshall Islands file this with Ministry of Culture and Internal Affairs."
+        },
+        {
+          "name": "Customary title question",
+          "description": "A lineage asks which office records a customary title question Residents of Marshall Islands file this with Ministry of Culture and Internal Affairs."
+        }
+      ],
+      "commonIssues": [
+        "In Marshall Islands, which counter accepts Land interest record when the applicant lives outside the main city",
+        "A Local government ordinance file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Customary title question after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Land interest record packet, matching the civil identity record.",
+        "Scan Local government ordinance supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Land interest record",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A family asks what land interest is recorded Residents of Marshall Islands file this with Ministry of Culture and Internal Affairs."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Land interest record form must match the identity document Marshall Islands already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Land interest record at Ministry of Culture and Internal Affairs and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "works-infrastructure",
+      "name": "Ministry of Works, Infrastructure, and Utilities",
+      "icon": "Zap",
+      "description": "Works, Infrastructure, and Utilities covers power, water, and public works on Majuro and Ebeye.",
+      "services": [
+        {
+          "name": "Power connection",
+          "description": "A household applies for a power connection Residents of Marshall Islands file this with Ministry of Works, Infrastructure, and Utilities."
+        },
+        {
+          "name": "Water tank delivery query",
+          "description": "An outer island asks about a water-tank delivery Residents of Marshall Islands file this with Ministry of Works, Infrastructure, and Utilities."
+        },
+        {
+          "name": "Road repair report",
+          "description": "A weto reports a failed road on Majuro Residents of Marshall Islands file this with Ministry of Works, Infrastructure, and Utilities."
+        }
+      ],
+      "commonIssues": [
+        "In Marshall Islands, which counter accepts Power connection when the applicant lives outside the main city",
+        "A Water tank delivery query file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Road repair report after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Power connection packet, matching the civil identity record.",
+        "Scan Water tank delivery query supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Power connection",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A household applies for a power connection Residents of Marshall Islands file this with Ministry of Works, Infrastructure, and Utilities."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Power connection form must match the identity document Marshall Islands already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Power connection at Ministry of Works, Infrastructure, and Utilities and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "transport-communications",
+      "name": "Ministry of Transportation, Communications, and Information Technology",
+      "icon": "Plane",
+      "description": "This ministry covers shipping, aviation, and communications between atolls Residents of Marshall Islands use Ministry of Transportation, Communications, and Information Technology for this work.",
+      "services": [
+        {
+          "name": "Field-trip ship schedule",
+          "description": "An outer island asks when the field-trip ship is due Residents of Marshall Islands file this with Ministry of Transportation, Communications, and Information Technology."
+        },
+        {
+          "name": "Air booking complaint",
+          "description": "A passenger complains about a domestic flight Residents of Marshall Islands file this with Ministry of Transportation, Communications, and Information Technology."
+        },
+        {
+          "name": "Telecom licence",
+          "description": "An operator asks about a communications licence Residents of Marshall Islands file this with Ministry of Transportation, Communications, and Information Technology."
+        }
+      ],
+      "commonIssues": [
+        "In Marshall Islands, which counter accepts Field-trip ship schedule when the applicant lives outside the main city",
+        "A Air booking complaint file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Telecom licence after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Field-trip ship schedule packet, matching the civil identity record.",
+        "Scan Air booking complaint supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Field-trip ship schedule",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "An outer island asks when the field-trip ship is due Residents of Marshall Islands file this with Ministry of Transportation, Communications, and Information Technology."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Field-trip ship schedule form must match the identity document Marshall Islands already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Field-trip ship schedule at Ministry of Transportation, Communications, and Information Technology and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
